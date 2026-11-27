@@ -17,6 +17,8 @@ Add blog posts as `_posts/YYYY-MM-DD-slug.md` with YAML front matter: `layout: p
 
 Edit styles in `assets/less/`, then regenerate the checked-in `assets/css/*.min.css`. JavaScript sources in `assets/js/_*.js` and `assets/js/plugins/` compile into `assets/js/scripts.min.js`. Never edit generated `_site/` or Jekyll caches.
 
+Bump `asset_version` in `_config.yml` when replacing portraits, favicons, or stylesheets; their URLs use this version to refresh browser caches.
+
 `_data/videos.yml` supplies `videos.md`: unique YouTube IDs, verified titles, publication dates, and channels. Include technical appearances and Ultimate Coder episodes; sort newest first. `/talks/` redirects to `/videos/`.
 
 ## Build and development
