@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>John A. De Goes</title>
+  <rect width="64" height="64" rx="12" fill="#242424"/>
+  <path fill="#fff" d="M14 14h17v24c0 8-4 12-12 12S7 46 7 38h8c0 3 1 5 4 5s4-2 4-5V22h-9z"/>
+  <path fill="#fff" fill-rule="evenodd" d="M35 14h9c10 0 15 7 15 18s-5 18-15 18h-9V14zm8 8v20h1c5 0 8-4 8-10s-3-10-8-10h-1z"/>
+</svg>

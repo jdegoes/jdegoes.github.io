@@ -1,0 +1,665 @@
+# Technical appearances, researched 2026-11-27 from YouTube channel archives,
+# name/topic/year searches, and original conference catalogs.
+# date is the YouTube publication date (including reuploads), not the event date.
+# Keep one entry per video ID. Titles and channels come from YouTube metadata.
+# The page sorts by date, newest first. Quote dates to keep them as strings.
+
+- id: "rAE_2kiEfvA"
+  title: "Software engineering in the AI era // Cause & Effect 10"
+  date: "2026-11-01"
+  channel: "Effect | TypeScript for the AI Era"
+
+- id: "n5xXuqRxlMM"
+  title: "Pull the Plug: Pi Durable Versus Pi on Golem"
+  date: "2026-10-28"
+  channel: "Golem Cloud"
+
+- id: "RjcE7ieeFc4"
+  title: "Golem 1.6 Release Live Stream"
+  date: "2026-10-20"
+  channel: "Ziverge"
+
+- id: "iM36AapdzvI"
+  title: "Golem 1.6 Release Live Stream"
+  date: "2026-10-19"
+  channel: "Golem Cloud"
+
+- id: "wQPxOyFMHHY"
+  title: "Golem Effect TS SDK Live Stream"
+  date: "2026-08-27"
+  channel: "Golem Cloud"
+
+- id: "IWY36o4aYWE"
+  title: "Golem Effect TS SDK Live Stream"
+  date: "2026-08-27"
+  channel: "Ziverge"
+
+- id: "NhbFv-E4xEo"
+  title: "Effect through the eyes of ZIO’s creator, John De Goes"
+  date: "2026-08-10"
+  channel: "Effect | TypeScript for the AI Era"
+
+- id: "irmz5X3c7Do"
+  title: "Software Engineering in the Age of AI // John De Goes // Cause & Effect 10"
+  date: "2026-08-07"
+  channel: "Effect | TypeScript for the AI Era"
+
+- id: "59QbEjsaBvA"
+  title: "Why TypeScript is a Good Fit for Unemployed Scala Developers"
+  date: "2026-07-31"
+  channel: "Ziverge"
+
+- id: "eADoos9xgwU"
+  title: "The FINAL Battle... Will AI Win? - The Ultimate Coder - Season Finale"
+  date: "2026-07-03"
+  channel: "The Ultimate Coder"
+
+- id: "p-0I5j5BAg8"
+  title: "Can the SASSY AI Architect... Really Win? - Episode 3 - The Ultimate Coder"
+  date: "2026-06-12"
+  channel: "The Ultimate Coder"
+
+- id: "zdUWwdoCl64"
+  title: "Golem Forge Hackathon - Winning Solution"
+  date: "2026-06-11"
+  channel: "Golem Cloud"
+
+- id: "Y_RPVXyZ8l4"
+  title: "Golem Forge Hackathon - Winning Solution"
+  date: "2026-06-11"
+  channel: "Ziverge"
+
+- id: "0XZkCqzYlMU"
+  title: "The SASSY AI Architect makes fun of the HUMANS - Episode 2 - The Ultimate Coder"
+  date: "2026-05-22"
+  channel: "The Ultimate Coder"
+
+- id: "6KCi8womtSA"
+  title: "The SASSY AI Architect makes fun of the HUMANS - Episode 1 - The Ultimate Coder"
+  date: "2026-05-15"
+  channel: "The Ultimate Coder"
+
+- id: "hlqrXvWIqDw"
+  title: "Golem 1.5 Live Launch & Hackathon"
+  date: "2026-05-14"
+  channel: "Ziverge"
+
+- id: "0tWDIZWwXJA"
+  title: "Golem 1.5 Live Launch & Hackathon"
+  date: "2026-05-14"
+  channel: "Golem Cloud"
+
+- id: "xMsJzODSMZg"
+  title: "Golem 1.3 Launch Event"
+  date: "2026-03-06"
+  channel: "Golem Cloud"
+
+- id: "gIojdReXUVA"
+  title: "Golem 1.4 Live Launch Event"
+  date: "2026-03-06"
+  channel: "Golem Cloud"
+
+- id: "Y3f9tSALMr8"
+  title: "Live - Building Durable AI Agents with TanStack AI + Golem"
+  date: "2026-03-06"
+  channel: "Golem Cloud"
+
+- id: "QCIpi4jv98M"
+  title: "Live - Principled & Invincible Agents — Effect AI on Golem"
+  date: "2026-03-06"
+  channel: "Golem Cloud"
+
+- id: "Q6nET_4QT1M"
+  title: "Live - Invincible Agents That Never Forget — Vercel AI SDK + Golem"
+  date: "2026-03-06"
+  channel: "Golem Cloud"
+
+- id: "P1DIhXwWoD8"
+  title: "Golem 1.1 Release Update"
+  date: "2026-03-06"
+  channel: "Golem Cloud"
+
+- id: "FqbFeWnsaY4"
+  title: "Live - Coding a NoSQL Database in TypeScript"
+  date: "2026-03-06"
+  channel: "Golem Cloud"
+
+- id: "x8ojRRevnDA"
+  title: "Calling All Rust Enthusiasts  Join Golem's Bounty to Hire Challenge!"
+  date: "2026-03-02"
+  channel: "Golem Cloud"
+
+- id: "qxSyc-gVFzc"
+  title: "Zymposium   Building a Twitter like Backend Using Golem"
+  date: "2026-03-02"
+  channel: "Golem Cloud"
+
+- id: "YM2ElH2Bops"
+  title: "Golem 1.0 Hackathon - Demos & Judging"
+  date: "2026-03-02"
+  channel: "Golem Cloud"
+
+- id: "RuuFB5wOYo4"
+  title: "Golem 1.0 Hackathon Kickoff"
+  date: "2026-03-02"
+  channel: "Golem Cloud"
+
+- id: "AVQS1JuM8lw"
+  title: "Winning Golem's Bounty to Hire Competition"
+  date: "2026-03-02"
+  channel: "Golem Cloud"
+
+- id: "UpsKTiszaA8"
+  title: "Deploying Auction App on Golem Cloud - Golem"
+  date: "2026-01-20"
+  channel: "Golem Cloud"
+
+- id: "PsGYtH8jDpk"
+  title: "Golem 1.0 - LIVE Launch Event (August 2024)"
+  date: "2026-01-20"
+  channel: "Golem Cloud"
+
+- id: "F-plUiw44lI"
+  title: "Golem Cloud - Writing the Auction App in Go"
+  date: "2026-01-20"
+  channel: "Golem Cloud"
+
+- id: "40dCPZR5hig"
+  title: "Golem Cloud - Migrating Auction App Module to Python"
+  date: "2026-01-20"
+  channel: "Golem Cloud"
+
+- id: "p5aw9ifc3h0"
+  title: "Golem Cloud - Golem's Scalable Auctions - Separate Workers"
+  date: "2026-01-19"
+  channel: "Golem Cloud"
+
+- id: "E6foltAP6Yc"
+  title: "Golem Cloud - Multiple Golem Workers and Auction App"
+  date: "2026-01-12"
+  channel: "Golem Cloud"
+
+- id: "avTVBwhyYPA"
+  title: "Golem Experience: Building a Serverless Application"
+  date: "2026-01-05"
+  channel: "Golem Cloud"
+
+- id: "q90QZ05wddU"
+  title: "John De Goes on API Design, Effect Systems, Entrepreneurship and The Ultimate Coder"
+  date: "2025-07-29"
+  channel: "Rock the Code"
+
+- id: "hWhxIYNl1T8"
+  title: "John De Goes - Euphoric Codecs & Dazzling Rainbows"
+  date: "2025-06-30"
+  channel: "LambdaConf"
+
+- id: "YcQbc9mR7A4"
+  title: "John De Goes - The Inescapable Essence And Extraordinary Beauty Of Streaming - Functional Scala 2024"
+  date: "2025-05-28"
+  channel: "Ziverge"
+
+- id: "5PBK9wwkENg"
+  title: "Scala Italy 2019: John A De Goes - A Tour Of Functional Design"
+  date: "2024-09-23"
+  channel: "Scala Italy"
+
+- id: "rH4goxYNHOw"
+  title: "[PART 2] Don't Rewrite ALL The Code: Leveraging WebAssembly for Type-Safe High-Performance Workflow"
+  date: "2024-09-12"
+  channel: "Ziverge"
+
+- id: "1DNltQ6mv-k"
+  title: "[PART 3] Don't Rewrite ALL The Code: Leveraging WebAssembly for Type-Safe High-Performance Workflow"
+  date: "2024-09-12"
+  channel: "Ziverge"
+
+- id: "4p9VNSLoN6Y"
+  title: "Zymposium - Building Better Open Source"
+  date: "2024-09-06"
+  channel: "Ziverge"
+
+- id: "CPG2dwUiOv8"
+  title: "Zymposium - Building Better Open Source"
+  date: "2024-08-16"
+  channel: "Ziverge"
+
+- id: "LEqQHn8UkZ8"
+  title: "Zymposium - Building Better Open Source"
+  date: "2024-08-09"
+  channel: "Ziverge"
+
+- id: "vlVUMgfGvjQ"
+  title: "[PART 1] Don't Rewrite ALL The Code: Leveraging WebAssembly for Type-Safe High-Performance Workflow"
+  date: "2024-07-26"
+  channel: "Ziverge"
+
+- id: "mrjxpwBpcP4"
+  title: "Zymposium - Building Better Open Source"
+  date: "2024-07-04"
+  channel: "Ziverge"
+
+- id: "6ZROektQPWM"
+  title: "Zymposium: Building Better Open Source (June 14th, 2024)"
+  date: "2024-06-19"
+  channel: "Ziverge"
+
+- id: "3tF9aYojd6U"
+  title: "Distributed Systems Wizardry by John A. De Goes"
+  date: "2024-06-18"
+  channel: "LambdaConf"
+
+- id: "7BaWley751Y"
+  title: "Interview with Jonathan Blow at LambdaConf 2024"
+  date: "2024-06-13"
+  channel: "LambdaConf"
+
+- id: "wG4d0HU8W6Q"
+  title: "Zymposium: May 24th, 2024"
+  date: "2024-06-12"
+  channel: "Ziverge"
+
+- id: "yi7HjF1ihAI"
+  title: "Zymposium: May 31st, 2024"
+  date: "2024-06-10"
+  channel: "Ziverge"
+
+- id: "ZrqkOjvbSVk"
+  title: "Zymposium: May 17th, 2024"
+  date: "2024-06-10"
+  channel: "Ziverge"
+
+- id: "pUrxtNU9qWo"
+  title: "Zymposium - Building Better Open Source series part II (April 5, 2024)"
+  date: "2024-04-25"
+  channel: "Ziverge"
+
+- id: "SlVgy-5stfE"
+  title: "Zymposium - How to Build an OSS Library that Provides Golden Testing (April 12, 2024)"
+  date: "2024-04-25"
+  channel: "Ziverge"
+
+- id: "Ei6VTwhI8QQ"
+  title: "Why Effect is more important than ZIO by John A. De Goes (Effect Days 2024)"
+  date: "2024-04-22"
+  channel: "Effect | TypeScript for the AI Era"
+
+- id: "hJz5CIOyohc"
+  title: "#85 Scala, Rust, and Durable Computing with John De Goes"
+  date: "2024-04-05"
+  channel: "Happy Path Programming"
+
+- id: "eCCV_T_EPVY"
+  title: "Zymposium - Learn How to Build Better Open Source with John A. De Goes (March 22, 2024)"
+  date: "2024-04-05"
+  channel: "Ziverge"
+
+- id: "fHPYetd3q2g"
+  title: "Building Durable Microservices with WebAssembly by John A. De Goes @ Wasm I/O 2024"
+  date: "2024-04-02"
+  channel: "WASM I/O"
+
+- id: "GA8NZVGPiNo"
+  title: "What Can Scala Learn from Rust? by John A. De Goes"
+  date: "2023-12-26"
+  channel: "Ziverge"
+
+- id: "ozHQmklDF2Y"
+  title: "Zymposium - Preparing ZIO HTTP Release with John A. De Goes"
+  date: "2023-07-31"
+  channel: "Ziverge"
+
+- id: "K1_c8HpT4zU"
+  title: "225 JSJ Functional Programming with John A. De Goes"
+  date: "2023-07-09"
+  channel: "Top End Devs"
+
+- id: "ygOmwze5ETk"
+  title: "ZIO 2 Runtime Improvements by John A. De Goes"
+  date: "2023-07-04"
+  channel: "Ziverge"
+
+- id: "akmTqL4SQ68"
+  title: "189 JSJ PureScript with John A. De Goes and Phil Freeman"
+  date: "2023-06-15"
+  channel: "Top End Devs"
+
+- id: "yNc9f_4Pt3k"
+  title: "The Business of the Scala Programming Language with John A. De Goes"
+  date: "2023-06-11"
+  channel: "Tech Conception"
+
+- id: "9I2xoQVzrhs"
+  title: "The Great Concurrency Smackdown: ZIO versus JDK by John A. De Goes"
+  date: "2023-02-16"
+  channel: "Ziverge"
+
+- id: "zUPeXoJMbfY"
+  title: "Migrating From Akka to ZIO Panel Discussion"
+  date: "2022-10-10"
+  channel: "Ziverge"
+
+- id: "aSmNMF8KyvY"
+  title: "Building Bulletproof Concurrent Applications on the JVM - John A. De Goes, Ziverge |Craft Conf 2022"
+  date: "2022-08-16"
+  channel: "CraftHub Events"
+
+- id: "9hAcW2oMl6M"
+  title: "What Functional Programming Can Learn From Object-Oriented Programming by John De Goes"
+  date: "2022-03-07"
+  channel: "Ziverge"
+
+- id: "lUgI5AGWxD8"
+  title: "The Hype and the Hope of Microservices by John A. De Goes"
+  date: "2021-07-07"
+  channel: "Ziverge"
+
+- id: "kStt56z8msw"
+  title: "The Hype and the Hope of Microservices, John De Goes at Scalac's Event"
+  date: "2021-06-25"
+  channel: "Scalac"
+
+- id: "QDleESXlZJw"
+  title: "John De Goes is Programming Without Type Classes"
+  date: "2021-06-02"
+  channel: "Berlin Functional Programming Group"
+
+- id: "GfNiDaL5aIM"
+  title: "Zymposium - ZIO Schema"
+  date: "2021-05-12"
+  channel: "Ziverge"
+
+- id: "u3pgyEiu9eU"
+  title: "The ZIO of the Future by John De Goes"
+  date: "2021-05-03"
+  channel: "Ziverge"
+
+- id: "k6GBKaG2MpQ"
+  title: "How to Write Unmaintainable (But Wicked Fast!) Code on the JVM by John A. De Goes"
+  date: "2021-04-28"
+  channel: "Ziverge"
+
+- id: "OFFrw5aJzG4"
+  title: "ZIO WORLD - ZIO Runtime System by John A. De Goes"
+  date: "2021-04-07"
+  channel: "Ziverge"
+
+- id: "NY2ZkcYZj54"
+  title: "This Is Your App on Scala 3 by John A. De Goes"
+  date: "2021-02-18"
+  channel: "Ziverge"
+
+- id: "p98W4bUtbO8"
+  title: "The Death of Tagless Final by John A. De Goes"
+  date: "2021-02-12"
+  channel: "Ziverge"
+
+- id: "SJeAb-XEIe8"
+  title: "The Rise Of Loom And The Evolution Of Reactive Programming"
+  date: "2020-11-02"
+  channel: "Ziverge"
+
+- id: "M0Fe2SRTm5c"
+  title: "John De Goes: One Monad to Rule Them All"
+  date: "2020-09-24"
+  channel: "Functional JVM Meetup"
+
+- id: "OwmHgL9F_9Q"
+  title: "SF Scala: Reimagining Functional Type Classes"
+  date: "2020-08-06"
+  channel: "FunctionalTV"
+
+- id: "mrHphQT4RpU"
+  title: "FP to the Min by John De Goes: Scala in the City Conference"
+  date: "2020-07-01"
+  channel: "Scala in the City"
+
+- id: "EcGZdzECmIk"
+  title: "Business benefits of functional programming and how to make it work for your company"
+  date: "2020-05-08"
+  channel: "Scalac"
+
+- id: "TIXRZeCMNEw"
+  title: "John de Goes on Functional Programming, ZIO, and Scala"
+  date: "2020-05-05"
+  channel: "SoftwareMill"
+
+- id: "xsk61FNEGmM"
+  title: "John DeGoes- Asynchronous and Concurrent Programming in Scala Part 1- λC 2019"
+  date: "2020-04-18"
+  channel: "LambdaConf"
+
+- id: "Z7oU3Sh8MMg"
+  title: "John DeGoes- Asynchronous and Concurrent Programming in Scala Part 2- λC 2019"
+  date: "2020-04-18"
+  channel: "LambdaConf"
+
+- id: "SeBkLDRVZYI"
+  title: "John DeGoes- Asynchronous and Concurrent Programming in Scala Part 3- λC 2019"
+  date: "2020-04-18"
+  channel: "LambdaConf"
+
+- id: "Zl06Fob0Dvs"
+  title: "Keynote: Snake Oils & Elixirs / John A De Goes"
+  date: "2020-04-14"
+  channel: "Scala Channel"
+
+- id: "MdYKEwuWR4U"
+  title: "SBTB 2019: Salar Rahmanian & John A. De Goes, Next-Level Diagnostics.... with ZIO"
+  date: "2020-01-17"
+  channel: "FunctionalTV"
+
+- id: "TWdC7DhvD8M"
+  title: "A Tour of ZIO"
+  date: "2020-01-14"
+  channel: "Ziverge"
+
+- id: "WUByY4J-B2Y"
+  title: "John De Goes - Upgrade Your Future"
+  date: "2019-12-13"
+  channel: "Код Желтый"
+
+- id: "xpz4rf1RS8c"
+  title: "Magic Tricks with Functional Effects by John A. De Goes"
+  date: "2019-12-04"
+  channel: "BeeScala"
+
+- id: "HWt8_lsFrZc"
+  title: "John De Goes: About John - a fireside Chat (Part II)"
+  date: "2019-10-30"
+  channel: "RISK IDENT"
+
+- id: "71yhnTGw0hY"
+  title: "John De Goes - 12 Steps To Better Scala (Part I)"
+  date: "2019-10-30"
+  channel: "RISK IDENT"
+
+- id: "USgfku1h7Hw"
+  title: "John De Goes - Upgrade Your Future (Scala Russia 28.09.2019)"
+  date: "2019-10-17"
+  channel: "Scala Russia"
+
+- id: "4tWztRextMk"
+  title: "John De Goes ZIO talk at Scala Russia 28.09.2019"
+  date: "2019-10-01"
+  channel: "Daron_"
+
+- id: "08eSR0vn4Vw"
+  title: "Live Coding a Concurrent Web Crawler - John Ⓐ De Goes"
+  date: "2019-05-31"
+  channel: "flatMap (Oslo)"
+
+- id: "mGxcaQs3JWI"
+  title: "John De Goes & 7mind.io - Error Management: Future vs ZIO"
+  date: "2019-05-13"
+  channel: "Himanshu Yadav"
+
+- id: "7hCVgoY4jjs"
+  title: "Discussing Sustainable Software Development with John (A) De Goes"
+  date: "2019-04-30"
+  channel: "Scott Nimrod"
+
+- id: "d6WWmia0BPM"
+  title: "ATOMICALLY { DELETE YOUR ACTORS } - John A De Goes & Wiem Zine Elabadine | Scalar 2019"
+  date: "2019-04-15"
+  channel: "SoftwareMill"
+
+- id: "0avvDRawkb0"
+  title: "Kyiv Scala meetup v9 - Implementing a game using FP concepts by John A De Goes"
+  date: "2019-04-07"
+  channel: "Kyiv Scala Group"
+
+- id: "-KA3BSdqYug"
+  title: "John A. De Goes at #ScalaUA - Thinking Functionally"
+  date: "2019-03-29"
+  channel: "ScalaUA Conference"
+
+- id: "K8OKLorIpZc"
+  title: "Meetup John de Goes on Orthogonality"
+  date: "2019-03-11"
+  channel: "JDriven"
+
+- id: "mkSHhsJXjdc"
+  title: "John A  De Goes - ZIO: Next-Generation Effects in Scala"
+  date: "2019-01-07"
+  channel: "ScalaIO FR"
+
+- id: "L8AEj6IRNEE"
+  title: "John A  De Goes - Blazing Fast, Pure Effects without Monads - λC 2018"
+  date: "2018-12-20"
+  channel: "LambdaConf"
+
+- id: "mLJYODobz44"
+  title: "Scale By The Bay 2018: John A. De Goes, Itamar Ravid, Scalaz Stream: Rebirth"
+  date: "2018-12-10"
+  channel: "FunctionalTV"
+
+- id: "onQSHiafAY8"
+  title: "John De Goes - ZIO Schedule: Conquering Flakiness and Recurrence with Pure Functional Programming"
+  date: "2018-10-22"
+  channel: "Scala in the City"
+
+- id: "sxudIMiOo68"
+  title: "Fun(c) 2018.7: John De Goes - FP to the Max"
+  date: "2018-07-30"
+  channel: "Fun(c)tional Programming Group"
+
+- id: "v8IQ-X2HkGE"
+  title: "Keynote: The Last Hope for Scala's Infinity War - John A. De Goes"
+  date: "2018-07-10"
+  channel: "Scalapeño"
+
+- id: "sFGnFKMSmL0"
+  title: "scalaz 8: A whole new game (John A. De Goes)"
+  date: "2018-05-22"
+  channel: "flatMap (Oslo)"
+
+- id: "Eihz7kqn6mU"
+  title: "John A  de Goes - SCALAZ 8 VS AKKA ACTORS"
+  date: "2018-04-16"
+  channel: "SoftwareMill"
+
+- id: "_-GD8VJW8jU"
+  title: "John A. De Goes - QUARK: A PURELY-FUNCTIONAL SCALA DSL FOR DATA PROCESSING & ANALYTICS"
+  date: "2018-01-10"
+  channel: "SoftwareMill"
+
+- id: "Cuuet1WMHUI"
+  title: "scale.bythebay.io: The Fun of Functional Programming Panel"
+  date: "2017-12-28"
+  channel: "FunctionalTV"
+
+- id: "TujbEboHYX8"
+  title: "scale.bythebay.io: John A. De Goes Interview"
+  date: "2017-12-24"
+  channel: "FunctionalTV"
+
+- id: "CIPGZzbPpeg"
+  title: "The Design of the Scalaz 8 Effect System - John A. De Goes"
+  date: "2017-12-17"
+  channel: "ScalaIO FR"
+
+- id: "wi_vLNULh9Y"
+  title: "scale.bythebay.io: John A. De Goes, The Design of the Scalaz 8 Effect System"
+  date: "2017-11-23"
+  channel: "FunctionalTV"
+
+- id: "bs41SNMQGwI"
+  title: "Vlad Patryshev:  Functors, Monads, and More in Scala, Presented by John A  De Goes - λC 2016"
+  date: "2017-03-05"
+  channel: "LambdaConf"
+
+- id: "A-lmrvsUi2Y"
+  title: "John DeGoes: Beyond Free Monads - λC Winter Retreat 2017"
+  date: "2017-02-28"
+  channel: "LambdaConf"
+
+- id: "c_ow2dcGM_k"
+  title: "scala.bythebay.io: John A. De Goes Interview"
+  date: "2017-01-07"
+  channel: "FunctionalTV"
+
+- id: "rhCYx-aDyWg"
+  title: "scala.bythebay.io: The Future of Functional Programming Panel"
+  date: "2016-12-19"
+  channel: "FunctionalTV"
+
+- id: "wEVfJSi2J5o"
+  title: "John De Goes: Streams for (Co)Free!"
+  date: "2016-12-04"
+  channel: "Heath Matlock"
+
+- id: "R_nYc4FItcI"
+  title: "scala.bythebay.io: John A. De Goes, Streams for (Co)Free!"
+  date: "2016-11-26"
+  channel: "FunctionalTV"
+
+- id: "JLevNswzYh8"
+  title: "John A  De Goes: MTL Versus Free  Deathmatch - λC 2016"
+  date: "2016-09-29"
+  channel: "LambdaConf"
+
+- id: "daFLRG_OjEA"
+  title: "John A De Goes: The Easy Peasy Lemon Squeezy, Statically Typed, Purely ... - Part 1"
+  date: "2016-09-27"
+  channel: "LambdaConf"
+
+- id: "6OahiNp_CXc"
+  title: "John A De Goes: The Easy Peasy Lemon Squeezy, Statically Typed, Purely ... - Part 2"
+  date: "2016-09-27"
+  channel: "LambdaConf"
+
+- id: "H28QqxO7Ihc"
+  title: "Move Over Free Monads: Make Way for Free Applicatives! — John de Goes"
+  date: "2016-01-11"
+  channel: "Propensive"
+
+- id: "buQNgW-voAg"
+  title: "LambdaConf 2015 - The Next Great Functional Programming Language   John A  De Goes"
+  date: "2016-01-06"
+  channel: "Confreaks"
+
+- id: "LqYfdmb0eUU"
+  title: "LambdaConf 2015 - Learn Functional Programming with PureScript   John A  De Goes"
+  date: "2015-12-30"
+  channel: "Confreaks"
+
+- id: "p-Ar8cs3CCQ"
+  title: "Building a Data Science Platform in Scala"
+  date: "2013-03-05"
+  channel: "InfoQ"
+
+- id: "aWn8c5Q_KFU"
+  title: "Learn about Efficient Functional IO in Scala (presentation from Northeast Scala Symposium)"
+  date: "2012-04-05"
+  channel: "InfoQ"
+
+- id: "G2ZQUtjLaY0"
+  title: "John DeGoes interviewed at Strata 2012"
+  date: "2012-03-03"
+  channel: "O'Reilly"
+
+- id: "BAFR4t1Nl_0"
+  title: "StartupTrek Interview with Boulder TechStar John De Goes, founder of ReportGrid"
+  date: "2012-02-07"
+  channel: "Steve Bell"

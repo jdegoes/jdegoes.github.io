@@ -41,10 +41,8 @@ links:
     url: /about/
   - title: Articles
     url: /articles/
-  - title: Talks
-    url: /talks/
-  - title: Photos
-    url: /photos/
+  - title: Videos
+    url: /videos/
 
 # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 timezone:    America/Denver
@@ -70,4 +68,4 @@ kramdown:
     coderay_css: class
 
 include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "*.sublime-project", "*.sublime-workspace", "test", "spec", "Gruntfile.js", "package.json", "node_modules"]
+exclude: ["AGENTS.md", "lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "*.sublime-project", "*.sublime-workspace", "test", "spec", "Gruntfile.js", "package.json", "node_modules"]
