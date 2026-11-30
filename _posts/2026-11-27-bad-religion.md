@@ -159,11 +159,11 @@ Buddhism, because it is not specifically directed at flourishing&mdash;but neith
 
 ### Environmentalism
 
-I've grouped *environmentalism* as into the category of *bad religions*, but I have to be careful to clarify that I mean *hard* environmentalism, as an independent religion, rather than as seaoning for another religion (e.g. *humanism*).
+I've grouped *environmentalism* as into the category of *bad religions*, but I have to be careful to clarify that I mean *hard* environmentalism, as an independent religion, rather than as seasoning for another religion (e.g. *humanism*).
 
-In its independent religious variant, environmentalism identifies man as evil, and all parts of nature (except man) as evil, with sins generally connected to human flourshing at the expense of "undesirable" changes to the environment.
+In its independent religious variant, environmentalism identifies man as evil, and all parts of nature (except man) as evil, with sins generally connected to human flourishing at the expense of "undesirable" changes to the environment.
 
-Hard environmentalists have not hestitated to call for human extinction (voluntary or with government coercion), or at least population control, as well as reductions in consumption, particularly consumption deemed luxurious or inessential.
+Hard environmentalists have not hesitated to call for human extinction (voluntary or with government coercion), or at least population control, as well as reductions in consumption, particularly consumption deemed luxurious or inessential.
 
 Hard environmentalism is clearly not only a bad religion, but one of the worst, as it is actively opposed to flourishing.
 
@@ -171,7 +171,7 @@ Hard environmentalism is clearly not only a bad religion, but one of the worst, 
 
 In wokeism, inequality of humans along any dimension (sex, beauty, wealth, intelligence, etc.) is assumed to be a great evil, caused by privileged oppressors who allegedly sustain a system of inequality in order to profit themselves at the expense of others.
 
-The greatest problem with wokeism is that it is *truth-hating* whenever and wherever that truth conflicts with its presuppotions.
+The greatest problem with wokeism is that it is *truth-hating* whenever and wherever that truth conflicts with its presuppositions.
 
 In real life, no two humans are "equal" (as if that could mean something), let alone the sexes, races, cultures, or religions. The universe is full of partial orders: men are stronger than women, but women have better communication skills than men (for example, and on average).
 
