@@ -191,7 +191,7 @@ But we can state that some religions are better than other specific religions, w
 
 Buddhism is bad. Hard environmentalism is bad. Wokeism is bad.
 
-Most secular religions I have seen or can imagine are bad. Christianity is often good, depending on the exact tradition (because of the variation, it's not possible to say that every possible realization of Christianity is good).
+Most secular religions I have seen or can imagine are bad. Christianity is often good, depending on the exact tradition (I say *often* because some progressive traditions do not actually accept anything in any canon, which means predicting their beliefs is impossible).
 
 I encourage everyone reading this post to answer one simple question:
 
