@@ -181,17 +181,17 @@ Wokeism is therefore a bad religion, proportionate to the degree it eschews trut
 
 ## Summary
 
-Everyone is religious, including those who deny being religious. Rather than tackle the difficult subject of which religion is true, in this post, I have instead argued that some religions are 'better' than others, using a very specific definition that I believe the majority of people are sympathetic to (*human flourishing*).
+Everyone is religious, including those who deny being religious. Rather than tackle the difficult subject of which religion is true, in this post, I have instead argued that some religions are *better* than others, using a very specific definition that I believe the majority of people are sympathetic to (*human flourishing*).
 
 Generally speaking, and holding other factors constant, religions that value natalism, homo sapien speciesism, dominionism, and truth-loving are *better* than those that do not, or which value their inverses.
 
 Due to the possibility of conflicts when optimizing between these dimensions, and because a weighting function requires an ethics not justifiable without further development, we cannot state that one religion is best, according to our defined notion of *better*.
 
-But we can state that some religions are better than other specific religions, which is equivalent to saying that some religions are worse than others. A worse religion is a bad religion (because there is one better), and we looked at several religions that are varying degrees of bad.
+But we can state that some religions are better than other specific religions, which is equivalent to saying that some religions are worse than others. A worse religion is a bad religion, and we looked at several religions that are varying degrees of bad.
 
 Buddhism is bad. Hard environmentalism is bad. Wokeism is bad.
 
-Most secular religions I have seen or can imagine are bad. Christianity is or can be good, depending on whether or not the Bible itself is used to define Christianity.
+Most secular religions I have seen or can imagine are bad. Christianity is often good, depending on the exact tradition (because of the variation, it's not possible to say that every possible realization of Christianity is good).
 
 I encourage everyone reading this post to answer one simple question:
 
