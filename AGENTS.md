@@ -23,7 +23,8 @@ Bump `asset_version` in `_config.yml` when replacing portraits, favicons, or sty
 
 ## Build and development
 
-- `bundle install`: install Gemfile dependencies with compatible Ruby/Bundler. `Gemfile.lock` is ignored; no shared version lock exists.
+- Use current Ruby/Bundler; on macOS, select Homebrew Ruby as documented in `README.md`. Install missing dependencies before attempting a build; do not rely on temporary gem installations.
+- `bundle config set --local path .bundle/gems`, then `bundle install`: install persistent checkout-local dependencies. `.bundle/` and `Gemfile.lock` are ignored. For a stale local lockfile, use `BUNDLE_VERSION=system bundle update --all` once.
 - `bundle exec jekyll build --disable-disk-cache`: build into `_site/` without modifying tracked caches.
 - `bundle exec jekyll serve --disable-disk-cache`: preview at `http://127.0.0.1:4000`; restart after configuration changes.
 - For asset changes, `npm install`, then `npx grunt recess` (CSS) or `npx grunt jshint uglify` (JavaScript). `npx grunt dev` watches sources. No automated test suite is configured; verify the build and affected rendered pages.

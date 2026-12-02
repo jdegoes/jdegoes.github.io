@@ -7,7 +7,7 @@ category:     articles
 tags:         [religion, Christianity, flourishing, philosophy]
 ---
 
-In my last post, I argued that everyone is religious&mdash;especially those who deny being religious.
+In my [last post]({% post_url 2026-01-06-everyone-is-religious %}), I argued that everyone is religious&mdash;especially those who deny being religious.
 
 If everyone must have a religion, just like everyone must breathe air or drink water, then the natural question to ask is: whose religion is the *best*?
 
